@@ -1,0 +1,9 @@
+[2025-08-24 17:47:24] Camera status checked: Not Detected or Permissions Denied
+[2025-08-24 17:48:10] Initial password set.
+[2025-08-24 17:48:14] Camera status checked: System Enabled (App Not Active)
+[2025-08-24 17:48:43] Camera Disabled (App-level)
+[2025-08-24 17:48:44] Camera status checked: System Enabled (App Not Active)
+[2025-08-24 17:49:09] Camera Enabled (App-level)
+[2025-08-24 17:49:09] Camera status checked: Enabled
+[2025-08-24 17:49:14] Error opening Project Info: name 'tempfile' is not defined
+[2025-08-24 17:49:31] Camera status checked: Enabled
